@@ -1,0 +1,7 @@
+{
+  "name": "鸿钰纳装饰 & 鸿钰家居",
+  "description": "惠州市鸿钰纳装饰公司官方平台 - 集成官网展示与鸿钰家居APP智能管理系统，提供2025年最新装修设计方案与施工管理。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
